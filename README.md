@@ -1,25 +1,16 @@
-<h2> Hi, I'm Bee! <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<img align='right' src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="230">
-<p><em>Bachelor of Economics at <a href="http://www.cmu.ac.th">Chiang Mai University</a><img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"></br>Master of Computer Science at <a href="https://www.we-stride.com">Chiang Mai University</a>
+# Hi 👋, I'm Bee Surangkana
+### AI Engineer — LLM & NLP for Thai financial documents | Economics × Computer Science (MSc, Chiang Mai University)
+
+# 💫 About Me:
+🔭 I’m currently working on a RAG system over Form 56-1 One Report filings — Thai-language question answering across long financial disclosures<br>👯 I’m looking to collaborate on Thai NLP, document AI and open-source RAG tooling<br>🤝 I’m looking for help with evaluating RAG faithfulness on long, table-heavy Thai documents<br>🌱 I’m currently learning LLM fine-tuning (LoRA/QLoRA), vLLM serving and MLOps on AWS<br>💬 Ask me about RAG pipelines, Thai NLP, embeddings & retrieval, and financial data<br>⚡ Fun fact: I started out as an economist and ended up teaching machines to read annual reports
 
 
-[![Linkedin: Surangkana](https://img.shields.io/badge/-Surangkana-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/Surangkana/)](https://www.linkedin.com/in/surangkana-takanta-01b03b111/)
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/surangkana-takanta-01b03b111) 
 
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### A little more about me...  
+**AI / LLM stack:** LangChain · Hugging Face Transformers · Sentence-Transformers · FAISS / Chroma · OpenAI & Gemini APIs · PyThaiNLP
 
-```javascript
-const bee = {
-  pronouns: "she" | "her",
-  languages: [Python, SQL],
-  ai: [Machine Learning, Deep Learning, LLMs, RAG, Prompt Engineering]
-  tools: [Git, Docker, VS Code, Jupyter],
-  frameworks: [LangChain, LlamaIndex, Hugging Face, PyTorch, scikit-learn],
-  vectorDB: [Pinecone, FAISS, ChromaDB],
-  currentlyLearning: [LangGraph, Agentic AI, MCP]
-}
-```
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
-
----
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
