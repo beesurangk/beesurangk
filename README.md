@@ -1,10 +1,10 @@
 # Hi 👋, I'm Bee Surangkana
 ### AI Developer — LLM & RAG | Thai NLP | Machine Learning | Deep Learning
 
-# 👩🏻‍💻 I build AI solutions that turn complex information into something people can actually use.
+👩🏻‍💻 I build AI solutions that turn complex information into something people can actually use.
 
 # 🎓 Education
-  💻 M.Sc. in Computer Science — Chiang Mai University
+  💻 M.Sc. in Computer Science — Chiang Mai University<br>
   📈 B.Econ. in Economics — Chiang Mai University
 
 # 🐰 About Me:
@@ -12,7 +12,21 @@ I'm interested in building practical AI systems, especially where LLMs, NLP, and
 
 My background in Economics helps me understand financial information, while Computer Science allows me to turn that knowledge into AI-powered solutions.
 
-🔭 #Currently building: A RAG system for Thai-language 56-1 One Report documents.<br>👯 I’m looking to collaborate on Thai NLP, document AI and open-source RAG tooling<br>🤝 #Exploring: Retrieval optimization, hybrid search, document understanding, and LLM applications.<br>🌱 I’m currently learning LLM fine-tuning (LoRA/QLoRA), vLLM serving and MLOps on AWS<br>💬 Ask me about RAG pipelines, Thai NLP, embeddings & retrieval, and financial data<br>⚡ Fun fact: I started out as an economist and ended up teaching machines to read annual reports
+- 🎀 **Currently building:** A RAG system for Thai-language 56-1 One Report documents.
+- 🧩 **Exploring:** Retrieval optimization, hybrid search, document understanding, and LLM applications.
+- ✨ **Open to collaborating on:** Thai NLP, Document AI, and open-source RAG projects.
+- 🌱 **Currently learning:** Training models, LLMs, and MLOps on AWS.
+- 💬 **Ask me about:** RAG pipelines, embeddings, information retrieval, and Thai financial documents.
+- ⚡ **Fun fact:** I started with Economics and ended up teaching machines to read annual reports.
+
+
+## 🛠️ Tech Stack & Tools
+
+**Programming & Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 
 ## 🌐 Socials:
