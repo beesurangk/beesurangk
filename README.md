@@ -1,8 +1,18 @@
 # Hi 👋, I'm Bee Surangkana
-### AI Engineer — LLM & NLP for Thai financial documents | Economics (B.Econ, Chiang Mai University) | Computer Science (MSc, Chiang Mai University)
+### AI Developer — LLM & RAG | Thai NLP | Machine Learning | Deep Learning
 
-# 💫 About Me:
-🔭 I’m currently working on a RAG system over Form 56-1 One Report filings — Thai-language question answering across long financial disclosures<br>👯 I’m looking to collaborate on Thai NLP, document AI and open-source RAG tooling<br>🤝 I’m looking for help with evaluating RAG faithfulness on long, table-heavy Thai documents<br>🌱 I’m currently learning LLM fine-tuning (LoRA/QLoRA), vLLM serving and MLOps on AWS<br>💬 Ask me about RAG pipelines, Thai NLP, embeddings & retrieval, and financial data<br>⚡ Fun fact: I started out as an economist and ended up teaching machines to read annual reports
+# 👩🏻‍💻 I build AI solutions that turn complex information into something people can actually use.
+
+# 🎓 Education
+  💻 M.Sc. in Computer Science — Chiang Mai University
+  📈 B.Econ. in Economics — Chiang Mai University
+
+# 🐰 About Me:
+I'm interested in building practical AI systems, especially where LLMs, NLP, and real-world data meet.
+
+My background in Economics helps me understand financial information, while Computer Science allows me to turn that knowledge into AI-powered solutions.
+
+🔭 #Currently building: A RAG system for Thai-language 56-1 One Report documents.<br>👯 I’m looking to collaborate on Thai NLP, document AI and open-source RAG tooling<br>🤝 #Exploring: Retrieval optimization, hybrid search, document understanding, and LLM applications.<br>🌱 I’m currently learning LLM fine-tuning (LoRA/QLoRA), vLLM serving and MLOps on AWS<br>💬 Ask me about RAG pipelines, Thai NLP, embeddings & retrieval, and financial data<br>⚡ Fun fact: I started out as an economist and ended up teaching machines to read annual reports
 
 
 ## 🌐 Socials:
