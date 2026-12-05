@@ -1,5 +1,5 @@
 # Hi 👋, I'm Bee Surangkana
-### AI Developer — LLM & RAG | Thai NLP | Machine Learning | Deep Learning
+### I'm still learning with AI — LLM & RAG | Thai NLP | Machine Learning | Deep Learning
 
 👩🏻‍💻 I build AI solutions that turn complex information into something people can actually use.
 
