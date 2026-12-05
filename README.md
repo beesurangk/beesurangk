@@ -20,6 +20,8 @@ My background in Economics helps me understand financial information, while Comp
 - ⚡ **Fun fact:** I started with Economics and ended up teaching machines to read annual reports.
 
 
+---
+
 ## 🛠️ Tech Stack & Tools
 
 **Programming & Backend**
@@ -27,6 +29,61 @@ My background in Economics helps me understand financial information, while Comp
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI & Machine Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**LLM & RAG**
+
+![RAG](https://img.shields.io/badge/RAG-6C5CE7?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-0A7EA4?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-2E8B57?style=flat-square)
+
+**Tools & Environment**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Project
+
+### Thai Financial Document RAG
+
+**Building a Retrieval-Augmented Generation system for Thai 56-1 One Report filings.**
+
+The goal is to make hundreds of pages of complex financial disclosures easier to search, understand, and explore through natural language questions.
+
+**What I'm working on:**
+- Hybrid retrieval combining dense and sparse search.
+- Chunking strategies for long-form financial documents.
+- Table-aware document processing.
+- Retrieval evaluation and answer quality.
+- Improving factual accuracy and reducing hallucinations.
+
+---
+
+## 🎯 Current Learning Journey
+
+I'm continuously improving my skills in:
+
+- LLM Fine-tuning — LoRA / QLoRA
+- Model Serving — vLLM
+- MLOps & Cloud Deployment — AWS
+- Production-ready AI applications
+
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with people interested in AI Engineering, LLMs, RAG, and Thai NLP.
+
+**Let's build something useful with AI.** 🚀
 
 
 ## 🌐 Socials:
